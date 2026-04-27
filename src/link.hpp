@@ -1,15 +1,14 @@
+#pragma once
 #include <string>
 
 class Link {
-  private:
+private:
     std::string material;
 
-  public:
-    Link(std::string material) {
-      this->material = material;
-    }
+public:
+    Link(std::string material) : material(material) {}
 
     std::string get_material() {
-      return this->material;
+        return this->material;
     }
-}
+};

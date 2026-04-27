@@ -1,5 +1,2 @@
-#include <string>
-
-std::string hello() {
-   return "Hello World!";
-}
+#include "hello.hpp"
+#include "link.hpp"
